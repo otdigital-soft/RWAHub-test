@@ -6,6 +6,13 @@
 
 3. Develop an `updateUser` API endpoint to allow updating user information with appropriate validation.
 
+## Quick Notes
+
+2. 
+`createClient` API endpoint is not being used. 
+
+3.
+In current [Edit Employee] modal, there was an issue for email input field. Fixed
 
 ## Required:
  Node.js 18+
